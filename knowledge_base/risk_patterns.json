@@ -1,0 +1,175 @@
+{
+  "audit_findings": {
+    "Non-compliance": {
+      "description": "Organization does not follow required policies, procedures, or regulatory requirements",
+      "iso_mapping": {
+        "frameworks": ["ISO 27001", "ISO 9001"],
+        "clauses": ["A.4 (Organization of information security)", "4 (Context of organization)"],
+        "severity": "High",
+        "keywords": ["non-compliance", "policy violation", "procedure breach", "regulatory failure"]
+      },
+      "departments": ["Operations", "HR", "Finance", "Marketing", "IT"],
+      "common_causes": [
+        "Lack of awareness and training",
+        "Inadequate documentation",
+        "Poor change management",
+        "Insufficient monitoring",
+        "Resource constraints"
+      ],
+      "recommendations": [
+        "Review and update policies and procedures",
+        "Implement compliance training program",
+        "Establish compliance monitoring system",
+        "Conduct regular compliance audits",
+        "Create accountability framework"
+      ]
+    },
+    "Fraudulent Activity": {
+      "description": "Intentional deception or dishonest action for unauthorized gain",
+      "iso_mapping": {
+        "frameworks": ["ISO 27001", "ISO 9001"],
+        "clauses": ["A.16 (Incident management)", "9 (Performance evaluation)"],
+        "severity": "Critical",
+        "keywords": ["fraud", "embezzlement", "misrepresentation", "unauthorized transaction"]
+      },
+      "departments": ["Finance", "Operations", "HR", "Marketing"],
+      "common_causes": [
+        "Weak access controls",
+        "Insufficient segregation of duties",
+        "Poor monitoring and detection",
+        "Inadequate employee vetting",
+        "Lack of internal controls"
+      ],
+      "recommendations": [
+        "Implement strong access controls and authentication",
+        "Enforce segregation of duties",
+        "Establish continuous monitoring system",
+        "Conduct background checks for employees",
+        "Implement fraud detection tools",
+        "Regular internal audits"
+      ]
+    },
+    "Control Weakness": {
+      "description": "Inadequate or ineffective controls that fail to prevent or detect issues",
+      "iso_mapping": {
+        "frameworks": ["ISO 27001", "ISO 9001"],
+        "clauses": ["A.5-A.18 (All security controls)", "4-9 (Quality controls)"],
+        "severity": "High",
+        "keywords": ["weak control", "control gap", "ineffective control", "missing control"]
+      },
+      "departments": ["IT", "HR", "Operations", "Finance"],
+      "common_causes": [
+        "Outdated control frameworks",
+        "Inadequate resources",
+        "Poor implementation",
+        "Lack of monitoring",
+        "Insufficient testing"
+      ],
+      "recommendations": [
+        "Conduct control assessment",
+        "Strengthen existing controls",
+        "Implement new controls as needed",
+        "Establish monitoring and testing procedures",
+        "Document all controls",
+        "Regular control effectiveness reviews"
+      ]
+    }
+  },
+  "risk_patterns": {
+    "Access_Control_Risk": {
+      "pattern": "Unauthorized or excessive access to sensitive systems/data",
+      "indicators": [
+        "Weak authentication mechanisms",
+        "Lack of MFA",
+        "Excessive user privileges",
+        "Shared credentials",
+        "Lack of access reviews"
+      ],
+      "iso_clause": "A.9",
+      "severity": "High",
+      "mitigation": [
+        "Implement MFA for all users",
+        "Use RBAC with least privilege",
+        "Quarterly access reviews",
+        "Single user accounts",
+        "Disable inactive accounts"
+      ]
+    },
+    "Data_Protection_Risk": {
+      "pattern": "Unencrypted or inadequately protected sensitive data",
+      "indicators": [
+        "Data transmitted over unencrypted channels",
+        "Data at rest without encryption",
+        "Inadequate data classification",
+        "Poor key management",
+        "Missing DLP controls"
+      ],
+      "iso_clause": "A.10",
+      "severity": "Critical",
+      "mitigation": [
+        "Encrypt all sensitive data at rest (AES-256)",
+        "Enforce TLS 1.3 for data in transit",
+        "Implement data classification scheme",
+        "Use HSM for key storage",
+        "Regular key rotation"
+      ]
+    },
+    "Backup_Recovery_Risk": {
+      "pattern": "Inadequate backup and disaster recovery capabilities",
+      "indicators": [
+        "No backup strategy",
+        "Infrequent backups",
+        "Single location backups",
+        "Untested recovery procedures",
+        "No backup verification"
+      ],
+      "iso_clause": "A.12.3",
+      "severity": "High",
+      "mitigation": [
+        "Implement daily incremental backups",
+        "Weekly full backups to multiple locations",
+        "Quarterly recovery testing",
+        "3-2-1 backup rule",
+        "Encrypt all backups"
+      ]
+    },
+    "Monitoring_Logging_Risk": {
+      "pattern": "Insufficient monitoring, logging, and alerting",
+      "indicators": [
+        "No centralized logging",
+        "Log data not preserved",
+        "No real-time alerts",
+        "Inadequate log retention",
+        "No log analysis"
+      ],
+      "iso_clause": "A.12.4",
+      "severity": "High",
+      "mitigation": [
+        "Implement SIEM solution",
+        "Log all security events",
+        "Set up real-time alerts",
+        "Retain logs for 12+ months",
+        "Conduct regular log reviews"
+      ]
+    },
+    "Change_Management_Risk": {
+      "pattern": "Uncontrolled changes to systems and infrastructure",
+      "indicators": [
+        "No change approval process",
+        "Changes without testing",
+        "No rollback procedures",
+        "Lack of change documentation",
+        "No impact assessment"
+      ],
+      "iso_clause": "A.12.1",
+      "severity": "High",
+      "mitigation": [
+        "Establish change control board",
+        "Require change approvals",
+        "Test in staging before production",
+        "Document all changes",
+        "Implement rollback procedures"
+      ]
+    }
+  }
+}

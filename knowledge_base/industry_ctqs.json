@@ -1,0 +1,496 @@
+{
+  "industries": {
+    "Healthcare": {
+      "ctqs": [
+        "Patient Safety",
+        "Data Confidentiality",
+        "Diagnosis Accuracy",
+        "Audit Traceability",
+        "Medical Record Integrity",
+        "Treatment Effectiveness",
+        "Regulatory Compliance (HIPAA)"
+      ],
+      "keywords": ["healthcare", "hospital", "clinic", "patient", "medical", "diagnosis", "hipaa"]
+    },
+    "Finance": {
+      "ctqs": [
+        "Transaction Accuracy",
+        "Financial Data Security",
+        "Fraud Prevention",
+        "Regulatory Compliance (SOX, PCI-DSS)",
+        "Audit Trail Completeness",
+        "Business Continuity",
+        "Customer Asset Protection"
+      ],
+      "keywords": ["finance", "banking", "payment", "transaction", "fraud", "pci-dss", "sox"]
+    },
+    "Manufacturing": {
+      "ctqs": [
+        "Production Quality",
+        "Supply Chain Integrity",
+        "Safety Compliance",
+        "Equipment Reliability",
+        "Process Documentation",
+        "Defect Prevention",
+        "Traceability"
+      ],
+      "keywords": ["manufacturing", "production", "supply chain", "quality", "defect"]
+    },
+    "IT": {
+      "ctqs": [
+        "System Availability",
+        "Data Security",
+        "Access Control",
+        "Incident Response",
+        "Change Management",
+        "Disaster Recovery",
+        "Performance Stability"
+      ],
+      "keywords": ["it", "system", "software", "database", "network", "security"]
+    },
+    "Retail": {
+      "ctqs": [
+        "Customer Data Protection",
+        "Point-of-Sale Security",
+        "Inventory Accuracy",
+        "Fraud Detection",
+        "Staff Training",
+        "Compliance Reporting",
+        "Audit Documentation"
+      ],
+      "keywords": ["retail", "store", "point-of-sale", "pos", "customer", "inventory"]
+    },
+    "Legal": {
+      "ctqs": [
+        "Confidentiality",
+        "Document Accuracy",
+        "Compliance with Regulations",
+        "Client Data Protection",
+        "Record Retention",
+        "Audit Trail",
+        "Professional Ethics"
+      ],
+      "keywords": ["legal", "law", "attorney", "confidential", "contract"]
+    },
+    "Aerospace": {
+      "ctqs": [
+        "Flight Safety",
+        "Avionics Reliability",
+        "Mission-Critical Availability",
+        "Regulatory Compliance (FAA)",
+        "Real-Time Performance",
+        "Fault Tolerance",
+        "System Validation",
+        "Traceability & Documentation",
+        "Quality Assurance"
+      ],
+      "keywords": ["aerospace", "avionics", "flight", "aircraft", "navigation", "radar", "faa"]
+    },
+    "Defence": {
+      "ctqs": [
+        "National Security Compliance",
+        "Classified Information Protection",
+        "System Integrity",
+        "Audit & Accountability",
+        "Cryptographic Controls",
+        "Personnel Clearance Management",
+        "Incident Response",
+        "Supply Chain Security",
+        "Defense-in-Depth Architecture"
+      ],
+      "keywords": ["defence", "defense", "military", "classified", "security", "cryptography", "audit"]
+    },
+    "Government Administration": {
+      "ctqs": [
+        "Regulatory Compliance",
+        "Public Accountability",
+        "Data Privacy (GDPR)",
+        "Information Security",
+        "Service Availability",
+        "Record Management",
+        "Fraud Prevention",
+        "Citizen Data Protection",
+        "Transparency & Auditing"
+      ],
+      "keywords": ["government", "public", "administration", "compliance", "regulation", "data privacy"]
+    },
+    "Automotive": {
+      "ctqs": [
+        "Vehicle Safety",
+        "System Reliability",
+        "Quality Assurance",
+        "Supply Chain Integrity",
+        "Regulatory Compliance (ISO 26262)",
+        "Cybersecurity (OTA Updates)",
+        "Testing & Validation",
+        "Defect Management",
+        "Traceability"
+      ],
+      "keywords": ["automotive", "vehicle", "car", "iso26262", "safety", "oem", "supplier"]
+    },
+    "Electronics": {
+      "ctqs": [
+        "Component Quality",
+        "Manufacturing Compliance",
+        "Supply Chain Security",
+        "Defect Prevention",
+        "Environmental Compliance (RoHS)",
+        "Testing Standards",
+        "Traceability",
+        "Reliability Assessment",
+        "Product Safety"
+      ],
+      "keywords": ["electronics", "semiconductor", "components", "manufacturing", "rohs", "quality"]
+    },
+    "Embedded Systems": {
+      "ctqs": [
+        "System Safety",
+        "Real-Time Performance",
+        "Reliability & Fault Tolerance",
+        "Code Quality & Review",
+        "Testing Coverage",
+        "Security Hardening",
+        "Memory Management",
+        "Regulatory Compliance",
+        "Documentation"
+      ],
+      "keywords": ["embedded", "firmware", "microcontroller", "real-time", "safety-critical", "testing"]
+    },
+    "Cybersecurity": {
+      "ctqs": [
+        "Threat Detection & Response",
+        "Vulnerability Management",
+        "Access Control & MFA",
+        "Encryption Standards",
+        "Incident Response",
+        "Security Monitoring",
+        "Compliance & Auditing",
+        "Penetration Testing",
+        "Risk Assessment"
+      ],
+      "keywords": ["cybersecurity", "security", "threat", "vulnerability", "encryption", "mfa", "audit"]
+    },
+    "Cloud Services": {
+      "ctqs": [
+        "Data Availability",
+        "Data Confidentiality",
+        "Disaster Recovery",
+        "Access Control",
+        "Compliance (SOC 2, ISO 27001)",
+        "Incident Response",
+        "Resource Isolation",
+        "Backup & Recovery",
+        "Audit Logging"
+      ],
+      "keywords": ["cloud", "aws", "azure", "gcp", "services", "availability", "compliance"]
+    },
+    "Software Testing & QA": {
+      "ctqs": [
+        "Test Coverage",
+        "Defect Detection",
+        "Quality Standards Compliance",
+        "Test Environment Integrity",
+        "Regression Testing",
+        "Performance Testing",
+        "Security Testing",
+        "Documentation & Traceability",
+        "Automation Reliability"
+      ],
+      "keywords": ["testing", "qa", "quality assurance", "test", "automation", "defect", "coverage"]
+    },
+    "SAP / ERP Services": {
+      "ctqs": [
+        "Data Integrity",
+        "Business Process Compliance",
+        "Access Control & Authorization",
+        "Change Management",
+        "System Availability",
+        "Audit Trail & Logging",
+        "Disaster Recovery",
+        "Performance Optimization",
+        "Integration Security"
+      ],
+      "keywords": ["sap", "erp", "enterprise", "business process", "compliance", "audit", "data"]
+    },
+    "Telecommunications": {
+      "ctqs": [
+        "Network Availability",
+        "Service Reliability",
+        "Data Confidentiality",
+        "Regulatory Compliance (TRAI)",
+        "Cybersecurity",
+        "Incident Response",
+        "Network Integrity",
+        "Fraud Detection",
+        "Customer Data Protection"
+      ],
+      "keywords": ["telecommunications", "telecom", "network", "carrier", "service", "compliance", "security"]
+    },
+    "Industrial Automation": {
+      "ctqs": [
+        "System Safety",
+        "Operational Continuity",
+        "Equipment Reliability",
+        "Real-Time Performance",
+        "Process Control Accuracy",
+        "Cybersecurity (ICS)",
+        "Maintenance & Documentation",
+        "Risk Assessment",
+        "Emergency Response"
+      ],
+      "keywords": ["industrial automation", "ics", "process control", "automation", "manufacturing", "safety"]
+    },
+    "SCADA / PLC Systems": {
+      "ctqs": [
+        "System Safety",
+        "Real-Time Availability",
+        "Data Integrity",
+        "Cybersecurity (IEC 62443)",
+        "Incident Response",
+        "Access Control",
+        "Monitoring & Logging",
+        "Disaster Recovery",
+        "Equipment Calibration"
+      ],
+      "keywords": ["scada", "plc", "industrial control", "iec62443", "automation", "safety-critical"]
+    },
+    "Staffing & HR Services": {
+      "ctqs": [
+        "Employee Data Protection",
+        "Compliance (Labor Laws)",
+        "Payroll Accuracy",
+        "Access Control",
+        "Audit Trail",
+        "Data Privacy",
+        "Background Verification",
+        "Contract Management",
+        "Fraud Prevention"
+      ],
+      "keywords": ["staffing", "hr", "human resources", "recruitment", "payroll", "compliance", "data"]
+    },
+    "Web & Mobile Applications": {
+      "ctqs": [
+        "Availability & Performance",
+        "Data Security",
+        "Application Security",
+        "User Data Protection",
+        "Incident Response",
+        "API Security",
+        "Code Quality",
+        "Compliance (GDPR, CCPA)",
+        "Testing & Validation"
+      ],
+      "keywords": ["web", "mobile", "application", "app", "security", "api", "performance", "gdpr"]
+    },
+    "Digital Marketing": {
+      "ctqs": [
+        "Data Privacy Compliance",
+        "Customer Data Protection",
+        "Fraud Detection",
+        "Campaign Compliance",
+        "Access Control",
+        "Audit Logging",
+        "Third-Party Risk Management",
+        "Consent Management",
+        "Regulatory Compliance (GDPR)"
+      ],
+      "keywords": ["digital marketing", "marketing", "advertising", "campaign", "data", "compliance", "gdpr"]
+    },
+    "Enterprise IT Services": {
+      "ctqs": [
+        "Service Availability",
+        "Data Security",
+        "Incident Response",
+        "Change Management",
+        "Compliance & Auditing",
+        "Access Control",
+        "Disaster Recovery",
+        "System Performance",
+        "Third-Party Risk Management"
+      ],
+      "keywords": ["enterprise", "it services", "managed services", "support", "compliance", "security"]
+    },
+    "Banking / NBFC": {
+      "ctqs": [
+        "Transaction Integrity",
+        "Regulatory Compliance (RBI)",
+        "Customer Data Security",
+        "Fraud Prevention & Detection",
+        "Audit Trail Completeness",
+        "Business Continuity",
+        "Access Control",
+        "AML/KYC Compliance",
+        "Incident Management"
+      ],
+      "keywords": ["banking", "nbfc", "bank", "financial", "compliance", "rbi", "fraud", "aml"]
+    },
+    "Energy & Utilities": {
+      "ctqs": [
+        "Operational Safety",
+        "System Reliability",
+        "Regulatory Compliance",
+        "Cybersecurity (ICS)",
+        "Environmental Compliance",
+        "Incident Response",
+        "Asset Management",
+        "Data Integrity",
+        "Emergency Preparedness"
+      ],
+      "keywords": ["energy", "utilities", "power", "electric", "compliance", "safety", "ics"]
+    },
+    "Logistics & Supply Chain": {
+      "ctqs": [
+        "Shipment Accuracy",
+        "Data Integrity",
+        "Compliance & Regulations",
+        "Security of Goods",
+        "System Reliability",
+        "Audit Trail",
+        "Fraud Prevention",
+        "Vendor Management",
+        "Performance Tracking"
+      ],
+      "keywords": ["logistics", "supply chain", "shipping", "warehouse", "compliance", "tracking"]
+    },
+    "Education": {
+      "ctqs": [
+        "Student Data Protection (FERPA)",
+        "Regulatory Compliance",
+        "System Availability",
+        "Intellectual Property Protection",
+        "Access Control",
+        "Audit Trail",
+        "Disaster Recovery",
+        "Academic Integrity",
+        "Security Awareness"
+      ],
+      "keywords": ["education", "university", "school", "ferpa", "student", "compliance", "data"]
+    },
+    "Pharma": {
+      "ctqs": [
+        "Product Safety",
+        "Data Integrity (21 CFR Part 11)",
+        "Regulatory Compliance (FDA)",
+        "Drug Traceability",
+        "Quality Control",
+        "Stability Testing",
+        "Adverse Event Management",
+        "Supply Chain Security",
+        "Clinical Trial Integrity"
+      ],
+      "keywords": ["pharma", "pharmaceutical", "drug", "fda", "clinical", "compliance", "21cfr"]
+    },
+    "Insurance": {
+      "ctqs": [
+        "Claims Accuracy",
+        "Policy Data Integrity",
+        "Regulatory Compliance (IRDAI)",
+        "Fraud Prevention",
+        "Customer Data Protection",
+        "Audit Trail",
+        "Business Continuity",
+        "Risk Assessment",
+        "Incident Management"
+      ],
+      "keywords": ["insurance", "claims", "policy", "irdai", "compliance", "fraud", "data"]
+    },
+    "Aviation": {
+      "ctqs": [
+        "Flight Safety",
+        "Crew Competency Management",
+        "Aircraft Maintenance",
+        "Regulatory Compliance (DGCA, FAA)",
+        "Security Measures",
+        "Incident Response",
+        "Cargo Safety",
+        "Air Traffic Control Coordination",
+        "Safety Management System"
+      ],
+      "keywords": ["aviation", "airline", "aircraft", "dgca", "faa", "safety", "compliance"]
+    },
+    "Real-Time Systems": {
+      "ctqs": [
+        "Deterministic Behavior",
+        "Latency & Response Time",
+        "System Reliability",
+        "Fault Tolerance",
+        "Real-Time Performance",
+        "Synchronization & Timing",
+        "Resource Management",
+        "Testing Coverage",
+        "Safety Compliance"
+      ],
+      "keywords": ["real-time", "realtime", "rtos", "embedded", "timing", "latency", "performance"]
+    },
+    "IoT Systems": {
+      "ctqs": [
+        "Device Security",
+        "Data Transmission Security",
+        "Scalability & Availability",
+        "Device Management",
+        "Firmware Updates",
+        "Interoperability",
+        "Power Management",
+        "Incident Response",
+        "Regulatory Compliance"
+      ],
+      "keywords": ["iot", "internet of things", "device", "sensor", "connectivity", "security"]
+    },
+    "DevOps / Infrastructure": {
+      "ctqs": [
+        "Infrastructure Availability",
+        "Security Hardening",
+        "Change Management",
+        "Automation Reliability",
+        "System Monitoring",
+        "Incident Response",
+        "Backup & Recovery",
+        "Compliance & Auditing",
+        "Performance Optimization"
+      ],
+      "keywords": ["devops", "infrastructure", "automation", "deployment", "compliance", "security"]
+    },
+    "Data Centers": {
+      "ctqs": [
+        "Facility Security",
+        "System Availability",
+        "Environmental Controls",
+        "Power Redundancy",
+        "Disaster Recovery",
+        "Access Control",
+        "Network Security",
+        "Compliance (ISO 27001, SOC 2)",
+        "Incident Management"
+      ],
+      "keywords": ["data center", "facility", "availability", "compliance", "security", "recovery"]
+    },
+    "E-Commerce": {
+      "ctqs": [
+        "Payment Security (PCI-DSS)",
+        "Customer Data Protection",
+        "Transaction Accuracy",
+        "Fraud Prevention",
+        "System Availability",
+        "Search & Inventory Accuracy",
+        "Compliance & Regulations",
+        "Audit Trail",
+        "Customer Trust & Integrity"
+      ],
+      "keywords": ["e-commerce", "ecommerce", "online", "payment", "pci-dss", "compliance", "security"]
+    },
+    "Public Sector": {
+      "ctqs": [
+        "Regulatory Compliance",
+        "Data Privacy (RTI, GDPR)",
+        "Public Accountability",
+        "Service Availability",
+        "Information Security",
+        "Fraud Prevention",
+        "Audit & Transparency",
+        "Citizen Rights Protection",
+        "Disaster Recovery"
+      ],
+      "keywords": ["public sector", "government", "public service", "compliance", "audit", "transparency"]
+    }
+  }
+}

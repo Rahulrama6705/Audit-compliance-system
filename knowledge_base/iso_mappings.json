@@ -1,0 +1,126 @@
+{
+  "iso_frameworks": {
+    "ISO 27001": {
+      "full_name": "Information Security Management System",
+      "version": "2022",
+      "categories": {
+        "Access_Control": {
+          "clause": "A.9",
+          "title": "Access Control",
+          "controls": [
+            "A.9.1 Business requirements of access control",
+            "A.9.2 User access management",
+            "A.9.3 User responsibilities",
+            "A.9.4 Access rights review",
+            "A.9.5 Password management"
+          ],
+          "keywords": ["password", "access", "authentication", "authorization", "login", "credential"]
+        },
+        "Cryptography": {
+          "clause": "A.10",
+          "title": "Cryptography",
+          "controls": [
+            "A.10.1 Cryptographic controls",
+            "A.10.2 Encryption"
+          ],
+          "keywords": ["encryption", "encrypt", "hash", "cipher", "cryptography", "ssl", "tls"]
+        },
+        "Operations_Security": {
+          "clause": "A.12",
+          "title": "Operations Security",
+          "controls": [
+            "A.12.1 Operational change management",
+            "A.12.2 Protection from malware",
+            "A.12.3 Backup",
+            "A.12.4 Logging and monitoring",
+            "A.12.5 Installation of software"
+          ],
+          "keywords": ["backup", "disaster recovery", "malware", "logging", "monitoring", "patch"]
+        },
+        "Communications_Security": {
+          "clause": "A.13",
+          "title": "Communications Security",
+          "controls": [
+            "A.13.1 Network security",
+            "A.13.2 Information transfer"
+          ],
+          "keywords": ["network", "firewall", "communication", "transfer", "api"]
+        },
+        "Supplier_Relationships": {
+          "clause": "A.15",
+          "title": "Supplier Relationships",
+          "controls": [
+            "A.15.1 Information security in supplier relationships",
+            "A.15.2 Supplier service delivery management"
+          ],
+          "keywords": ["vendor", "supplier", "third-party", "outsource", "provider"]
+        },
+        "Incident_Management": {
+          "clause": "A.16",
+          "title": "Information Security Incident Management",
+          "controls": [
+            "A.16.1 Management of information security incidents and improvements"
+          ],
+          "keywords": ["incident", "breach", "attack", "compromise", "response", "recovery"]
+        }
+      }
+    },
+    "ISO 9001": {
+      "full_name": "Quality Management System",
+      "version": "2015",
+      "categories": {
+        "Context": {
+          "clause": "4",
+          "title": "Context of the Organization",
+          "controls": [
+            "4.4 Documented information"
+          ],
+          "keywords": ["documentation", "procedure", "policy", "sop", "record"]
+        },
+        "Leadership": {
+          "clause": "5",
+          "title": "Leadership",
+          "controls": [
+            "5.1 Leadership and commitment"
+          ],
+          "keywords": ["leadership", "commitment", "responsibility", "management"]
+        },
+        "Planning": {
+          "clause": "6",
+          "title": "Planning",
+          "controls": [
+            "6.2 Competence"
+          ],
+          "keywords": ["planning", "competence", "training", "skill", "qualification"]
+        },
+        "Support": {
+          "clause": "7",
+          "title": "Support",
+          "controls": [
+            "7.1 Resources",
+            "7.2 Competence",
+            "7.3 Awareness"
+          ],
+          "keywords": ["resource", "competence", "awareness", "training", "communication"]
+        },
+        "Operation": {
+          "clause": "8",
+          "title": "Operation",
+          "controls": [
+            "8.5 Control of externally provided processes",
+            "8.6 Control of production"
+          ],
+          "keywords": ["operation", "production", "control", "quality", "defect", "supplier"]
+        },
+        "Performance": {
+          "clause": "9",
+          "title": "Performance Evaluation",
+          "controls": [
+            "9.1 Monitoring and measurement"
+          ],
+          "keywords": ["performance", "monitoring", "measurement", "audit", "evaluation"]
+        }
+      }
+    }
+  }
+}

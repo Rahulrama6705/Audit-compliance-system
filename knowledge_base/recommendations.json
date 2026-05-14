@@ -1,0 +1,116 @@
+{
+  "recommendations": {
+    "Access_Control": {
+      "iso_clause": "A.9",
+      "framework": "ISO 27001",
+      "recommendations": [
+        "Implement Multi-Factor Authentication (MFA) for all user accounts",
+        "Enforce strong password policies (minimum 12 characters, complexity)",
+        "Implement password rotation every 90 days",
+        "Use password managers for credential storage",
+        "Apply Role-Based Access Control (RBAC) with least privilege principle",
+        "Implement Single Sign-On (SSO) for centralized authentication",
+        "Monitor and log all access attempts",
+        "Conduct quarterly access reviews and remove unnecessary permissions",
+        "Implement privileged access management (PAM) for admin accounts",
+        "Use biometric authentication where appropriate"
+      ]
+    },
+    "Cryptography": {
+      "iso_clause": "A.10",
+      "framework": "ISO 27001",
+      "recommendations": [
+        "Use AES-256 encryption for data at rest",
+        "Enforce TLS 1.3 for all data in transit",
+        "Implement end-to-end encryption for sensitive communications",
+        "Use Hardware Security Module (HSM) for key storage",
+        "Implement proper key rotation procedures",
+        "Conduct regular cryptographic audits",
+        "Document all encryption standards and policies",
+        "Use ECC (Elliptic Curve Cryptography) for new implementations",
+        "Disable weak cipher suites",
+        "Implement secure certificate management"
+      ]
+    },
+    "Operations_Security": {
+      "iso_clause": "A.12",
+      "framework": "ISO 27001",
+      "recommendations": [
+        "Implement daily incremental backups",
+        "Maintain weekly full backups in geographically separated locations",
+        "Test backup restoration procedures quarterly",
+        "Document backup and disaster recovery procedures",
+        "Implement 3-2-1 backup rule (3 copies, 2 media types, 1 offsite)",
+        "Encrypt all backups at rest and in transit",
+        "Implement antivirus and anti-malware solutions",
+        "Keep all systems and software patched and updated",
+        "Implement centralized logging and monitoring",
+        "Conduct regular security audits"
+      ]
+    },
+    "Incident_Management": {
+      "iso_clause": "A.16",
+      "framework": "ISO 27001",
+      "recommendations": [
+        "Establish an incident response team (IRT)",
+        "Create incident response plan with clear procedures",
+        "Define incident severity levels and escalation paths",
+        "Implement 24/7 incident hotline or ticketing system",
+        "Conduct quarterly incident response drills",
+        "Maintain incident log with timeline and actions",
+        "Implement forensic evidence preservation procedures",
+        "Conduct post-incident reviews (RCA) for all incidents",
+        "Communicate with stakeholders and authorities as required",
+        "Update procedures based on lessons learned"
+      ]
+    },
+    "Quality_Management": {
+      "iso_clause": "4-9",
+      "framework": "ISO 9001",
+      "recommendations": [
+        "Create comprehensive Standard Operating Procedures (SOPs)",
+        "Document all critical business processes",
+        "Maintain version control for all procedures",
+        "Implement change management process for all changes",
+        "Conduct annual procedure reviews and updates",
+        "Ensure procedures are accessible to relevant personnel",
+        "Implement competency assessment for all staff",
+        "Provide regular training on procedures",
+        "Track training completion and competency levels",
+        "Use quality metrics to measure process effectiveness"
+      ]
+    },
+    "Supplier_Management": {
+      "iso_clause": "A.15",
+      "framework": "ISO 27001",
+      "recommendations": [
+        "Establish vendor security assessment process",
+        "Implement vendor SLAs with security requirements",
+        "Conduct annual vendor security audits",
+        "Define contractual security obligations",
+        "Implement vendor risk scoring system",
+        "Monitor vendor compliance continuously",
+        "Establish incident response procedures with vendors",
+        "Document all vendor security incidents",
+        "Review vendor performance metrics quarterly",
+        "Maintain updated vendor inventory and contacts"
+      ]
+    },
+    "Training_Awareness": {
+      "iso_clause": "A.7.2, 6.2",
+      "framework": "ISO 27001 & ISO 9001",
+      "recommendations": [
+        "Conduct mandatory annual security training (8+ hours)",
+        "Implement role-specific training programs",
+        "Track training completion and competency assessments",
+        "Update training content quarterly based on threats",
+        "Test user awareness with simulated phishing",
+        "Maintain training records for audit trails",
+        "Use certified security trainers",
+        "Implement onboarding security training for new hires",
+        "Create security awareness campaigns",
+        "Measure training effectiveness with assessments"
+      ]
+    }
+  }
+}

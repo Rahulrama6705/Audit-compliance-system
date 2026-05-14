@@ -1,0 +1,371 @@
+{
+  "industries": [
+    {
+      "name": "Healthcare",
+      "ctq": [
+        "Patient Data Confidentiality",
+        "Secure Access Control",
+        "Audit Traceability",
+        "Regulatory Compliance (HIPAA/GDPR)",
+        "Data Integrity"
+      ]
+    },
+    {
+      "name": "Manufacturing",
+      "ctq": [
+        "Production Safety",
+        "Quality Control",
+        "Supply Chain Security",
+        "Equipment Security",
+        "Process Documentation"
+      ]
+    },
+    {
+      "name": "Banking",
+      "ctq": [
+        "Financial Data Protection",
+        "Transaction Security",
+        "Fraud Prevention",
+        "Regulatory Compliance (PCI-DSS, SOX)",
+        "Business Continuity"
+      ]
+    },
+    {
+      "name": "Automotive",
+      "ctq": [
+        "Vehicle Safety",
+        "Supply Chain Integrity",
+        "Intellectual Property",
+        "Production Quality",
+        "Component Traceability"
+      ]
+    },
+    {
+      "name": "Medical",
+      "ctq": [
+        "Patient Safety",
+        "Device Security",
+        "Data Protection",
+        "Medical Records Integrity",
+        "Compliance with FDA/MDR"
+      ]
+    },
+    {
+      "name": "IT",
+      "ctq": [
+        "System Availability",
+        "Data Security",
+        "Access Control",
+        "Incident Response",
+        "Change Management"
+      ]
+    }
+  ],
+  "risk_mappings": [
+    {
+      "id": "password_sharing",
+      "industry": ["Healthcare", "Banking", "Medical", "IT"],
+      "keywords": ["password", "credential", "login", "authentication", "secret", "share", "sharing"],
+      "ctq_affected": ["Secure Access Control", "Audit Traceability", "Data Protection"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.9 Access Control",
+          "subclauses": ["A.9.1 Business requirements of access control", "A.9.2 User access management", "A.9.3 User responsibilities", "A.9.4 Access rights review"],
+          "severity": "High",
+          "recommendations": [
+            "Implement Multi-Factor Authentication (MFA)",
+            "Enforce strong password policies (minimum 12 chars, complexity rules)",
+            "Implement password rotation (90-day cycle minimum)",
+            "Use password managers for credential storage",
+            "Apply Role-Based Access Control (RBAC)",
+            "Implement Single Sign-On (SSO) for centralized auth",
+            "Monitor and log all access attempts",
+            "Conduct quarterly access reviews"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unencrypted_data",
+      "industry": ["Healthcare", "Banking", "Medical", "Manufacturing", "IT"],
+      "keywords": ["encryption", "encrypt", "unencrypted", "plaintext", "data transfer", "communication", "transmission"],
+      "ctq_affected": ["Data Security", "Data Protection", "Financial Data Protection"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.10 Cryptography",
+          "subclauses": ["A.10.1 Cryptographic controls", "A.10.2 Encryption"],
+          "severity": "Critical",
+          "recommendations": [
+            "Use AES-256 encryption for data at rest",
+            "Enforce TLS 1.3 for data in transit",
+            "Implement end-to-end encryption for sensitive channels",
+            "Manage encryption keys securely (HSM or key vault)",
+            "Conduct regular cryptographic audits",
+            "Document encryption standards and policies",
+            "Use strong certificate management (ECC preferred)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missing_backup",
+      "industry": ["Banking", "Healthcare", "IT", "Manufacturing", "Medical"],
+      "keywords": ["backup", "disaster recovery", "backup", "recovery", "downtime", "continuity", "availability"],
+      "ctq_affected": ["Business Continuity", "Data Integrity", "System Availability"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.12 Operations Security",
+          "subclauses": ["A.12.3 Backup"],
+          "severity": "High",
+          "recommendations": [
+            "Implement daily incremental backups",
+            "Maintain weekly full backups",
+            "Store backups in geographically separated locations",
+            "Test backup restoration quarterly (RTO/RPO defined)",
+            "Document backup and recovery procedures",
+            "Implement 3-2-1 backup rule (3 copies, 2 media types, 1 offsite)",
+            "Encrypt all backups at rest and in transit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inadequate_monitoring",
+      "industry": ["IT", "Healthcare", "Banking", "Manufacturing", "Medical"],
+      "keywords": ["logging", "monitoring", "audit", "detection", "visibility", "oversight", "tracking"],
+      "ctq_affected": ["Audit Traceability", "Incident Response", "System Availability"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.12.4 Logging and Monitoring",
+          "subclauses": ["A.12.4.1 Event logging", "A.12.4.2 Monitoring system use", "A.12.4.3 Administrator and operator logs", "A.12.4.4 Clock synchronization"],
+          "severity": "High",
+          "recommendations": [
+            "Implement centralized logging (SIEM solution)",
+            "Log all security events (logins, access, changes)",
+            "Retain logs for minimum 12 months",
+            "Implement real-time alerting for suspicious activity",
+            "Synchronize clocks across all systems (NTP)",
+            "Protect logs from tampering (write-once, read-many)",
+            "Conduct monthly log reviews"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lack_of_documentation",
+      "industry": ["Manufacturing", "Banking", "Healthcare", "Automotive", "IT"],
+      "keywords": ["documentation", "procedure", "policy", "sop", "standard", "process", "record"],
+      "ctq_affected": ["Process Documentation", "Regulatory Compliance", "Quality Control"],
+      "frameworks": [
+        {
+          "name": "ISO 9001",
+          "clause": "4 Context of the organization",
+          "subclauses": ["4.4 Documented information"],
+          "severity": "Medium",
+          "recommendations": [
+            "Create comprehensive SOPs (Standard Operating Procedures)",
+            "Document all critical business processes",
+            "Maintain version control for all procedures",
+            "Implement change management process",
+            "Conduct annual procedure reviews",
+            "Ensure procedures are accessible to relevant personnel",
+            "Store procedures in protected environment (intranet, wiki)"
+          ]
+        },
+        {
+          "name": "ISO 27001",
+          "clause": "A.7 Human Resource Security",
+          "subclauses": ["A.7.2 During employment"],
+          "severity": "Medium",
+          "recommendations": [
+            "Create security awareness policies",
+            "Establish incident reporting procedures",
+            "Document acceptable use policies",
+            "Create access control procedures",
+            "Maintain records of all security training"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insider_threat",
+      "industry": ["Banking", "Healthcare", "IT", "Manufacturing"],
+      "keywords": ["insider", "threat", "rogue", "employee", "malicious", "sabotage", "abuse"],
+      "ctq_affected": ["Secure Access Control", "Audit Traceability", "Data Security"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.9.2 User Access Management",
+          "subclauses": ["A.9.2.1 User registration and de-registration", "A.9.2.6 Removal or adjustment of access rights"],
+          "severity": "High",
+          "recommendations": [
+            "Implement principle of least privilege (PoLP)",
+            "Enforce role separation (segregation of duties)",
+            "Implement privileged access management (PAM)",
+            "Monitor user activities with User and Entity Behavior Analytics (UEBA)",
+            "Conduct background checks for sensitive roles",
+            "Implement exit procedures for departed employees",
+            "Use behavior anomaly detection systems",
+            "Maintain audit trail of all privileged actions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vulnerable_supply_chain",
+      "industry": ["Manufacturing", "Automotive", "Banking", "Healthcare"],
+      "keywords": ["vendor", "third-party", "supplier", "outsource", "provider", "dependency", "integration"],
+      "ctq_affected": ["Supply Chain Security", "Supply Chain Integrity"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.15 Supplier Relationships",
+          "subclauses": ["A.15.1 Information security in supplier relationships", "A.15.2 Supplier service delivery management"],
+          "severity": "High",
+          "recommendations": [
+            "Establish vendor security assessment process",
+            "Implement vendor SLAs with security requirements",
+            "Conduct annual vendor security audits",
+            "Define contractual security obligations",
+            "Implement vendor risk scoring",
+            "Monitor vendor compliance continuously",
+            "Establish incident response with vendors",
+            "Document all vendor security incidents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "non_compliance_training",
+      "industry": ["Healthcare", "Banking", "IT", "Manufacturing", "Medical"],
+      "keywords": ["training", "awareness", "education", "competence", "skill", "knowledge", "certification"],
+      "ctq_affected": ["Audit Traceability", "Regulatory Compliance"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.7.2 During employment",
+          "subclauses": ["A.7.2.2 Information security awareness, education and training"],
+          "severity": "Medium",
+          "recommendations": [
+            "Conduct mandatory annual security training (8+ hours)",
+            "Implement role-specific training programs",
+            "Track training completion and competency assessments",
+            "Update training content quarterly based on threats",
+            "Test user awareness with simulated phishing",
+            "Maintain training records for audit trails",
+            "Use certified security trainers",
+            "Implement onboarding security training for new hires"
+          ]
+        },
+        {
+          "name": "ISO 9001",
+          "clause": "6.2 Competence",
+          "subclauses": ["6.2.1 General", "6.2.2 Determine competence"],
+          "severity": "Medium",
+          "recommendations": [
+            "Define competency requirements per role",
+            "Assess employee competency levels",
+            "Provide skill development opportunities",
+            "Document training and competency evaluation",
+            "Review competency needs annually"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weak_change_management",
+      "industry": ["IT", "Manufacturing", "Banking", "Healthcare"],
+      "keywords": ["change", "deployment", "release", "update", "patch", "modification", "approval"],
+      "ctq_affected": ["System Availability", "Data Integrity", "Process Documentation"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.12.1 Operational change management",
+          "subclauses": ["A.12.1.1 Change management"],
+          "severity": "High",
+          "recommendations": [
+            "Implement change control board (CCB)",
+            "Define change request procedure with impact assessment",
+            "Require approval before deploying changes",
+            "Implement rollback procedures for failed changes",
+            "Test changes in staging before production",
+            "Document all changes with audit trail",
+            "Notify stakeholders of planned changes",
+            "Implement change communication protocol"
+          ]
+        },
+        {
+          "name": "ISO 9001",
+          "clause": "8.5 Control of externally provided processes, products and services",
+          "subclauses": ["8.5.1 General"],
+          "severity": "Medium",
+          "recommendations": [
+            "Define change impact assessment criteria",
+            "Establish change scheduling process",
+            "Implement pre and post-change verification",
+            "Maintain change documentation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality_defects",
+      "industry": ["Manufacturing", "Automotive", "Medical"],
+      "keywords": ["quality", "defect", "defective", "failure", "non-conforming", "reject", "issue"],
+      "ctq_affected": ["Quality Control", "Product Safety", "Device Safety"],
+      "frameworks": [
+        {
+          "name": "ISO 9001",
+          "clause": "8.6 Control of externally provided processes",
+          "subclauses": ["8.6.1 Processes, products and services provided by external providers"],
+          "severity": "High",
+          "recommendations": [
+            "Implement incoming quality inspection process",
+            "Define acceptance criteria for products/services",
+            "Establish non-conformance tracking system",
+            "Implement corrective action process",
+            "Conduct root cause analysis for defects",
+            "Maintain quality records and statistics",
+            "Implement preventive measures based on trends",
+            "Use Statistical Process Control (SPC)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incident_response_gap",
+      "industry": ["IT", "Healthcare", "Banking", "Manufacturing"],
+      "keywords": ["incident", "breach", "attack", "compromise", "response", "recovery", "disaster"],
+      "ctq_affected": ["Incident Response", "Business Continuity"],
+      "frameworks": [
+        {
+          "name": "ISO 27001",
+          "clause": "A.16 Information security incident management",
+          "subclauses": ["A.16.1 Management of information security incidents and improvements"],
+          "severity": "Critical",
+          "recommendations": [
+            "Establish incident response team (IRT)",
+            "Create incident response plan with clear procedures",
+            "Define incident severity levels and escalation paths",
+            "Implement 24/7 incident hotline/ticketing",
+            "Conduct quarterly incident response drills",
+            "Maintain incident log with timeline and actions",
+            "Implement forensic evidence preservation procedures",
+            "Conduct post-incident reviews (RCA)",
+            "Communicate with stakeholders and authorities as required"
+          ]
+        }
+      ]
+    }
+  ],
+  "severity_keywords": {
+    "critical": ["critical", "breach", "down", "unavailable", "destroyed", "compromised"],
+    "high": ["unauthorized access", "data exposure", "sensitive", "confidential", "security risk"],
+    "medium": ["degraded", "missing", "weak", "inadequate", "non-compliant"],
+    "low": ["minor", "documentation", "improvement", "enhancement"]
+  }
+}

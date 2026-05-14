@@ -1,0 +1,82 @@
+{
+  "severity_levels": {
+    "Critical": {
+      "level": 1,
+      "score": 9.0,
+      "description": "Immediate risk to business operations, requires urgent remediation",
+      "indicators": [
+        "Data breach",
+        "System down",
+        "Financial loss",
+        "Regulatory violation",
+        "Security compromise",
+        "Unauthorized access to sensitive data",
+        "Failure of critical systems"
+      ],
+      "response_time": "Immediate (0-4 hours)",
+      "color": "#FF0000"
+    },
+    "High": {
+      "level": 2,
+      "score": 7.0,
+      "description": "Significant risk requiring immediate attention and remediation",
+      "indicators": [
+        "Weak authentication",
+        "Unencrypted data",
+        "Missing backup",
+        "Poor change management",
+        "Inadequate access control",
+        "Lack of monitoring",
+        "Insufficient documentation"
+      ],
+      "response_time": "Within 24 hours",
+      "color": "#FF8800"
+    },
+    "Medium": {
+      "level": 3,
+      "score": 5.0,
+      "description": "Moderate risk that should be addressed in planned maintenance",
+      "indicators": [
+        "Non-compliance issues",
+        "Outdated procedures",
+        "Gaps in training",
+        "Minor security weaknesses",
+        "Incomplete records",
+        "Partial documentation"
+      ],
+      "response_time": "Within 1-2 weeks",
+      "color": "#FFCC00"
+    },
+    "Low": {
+      "level": 4,
+      "score": 3.0,
+      "description": "Minor issues that should be addressed but not urgent",
+      "indicators": [
+        "Documentation improvements needed",
+        "Process improvements suggested",
+        "Best practice recommendations",
+        "Optimization opportunities"
+      ],
+      "response_time": "Within 1 month",
+      "color": "#00DD00"
+    }
+  },
+  "severity_keywords": {
+    "Critical": [
+      "breach", "down", "crash", "failure", "compromise", "unauthorized", "critical",
+      "emergency", "disaster", "data loss", "financial loss", "regulatory", "violation"
+    ],
+    "High": [
+      "weak", "unencrypted", "missing", "vulnerable", "inadequate", "insufficient",
+      "non-compliance", "risk", "unauthorized access", "exposure", "exploit"
+    ],
+    "Medium": [
+      "gap", "improvement", "outdated", "incomplete", "maintenance", "degraded",
+      "issue", "problem", "concern", "observation"
+    ],
+    "Low": [
+      "minor", "documentation", "suggestion", "recommendation", "enhancement",
+      "optimization", "best practice"
+    ]
+  }
+}
